@@ -137,7 +137,7 @@ L_sparsity = Σ |G_ij|
 
 ---
 
-## 📉 Gate Distribution (Best Model)
+##  Gate Distribution (Best Model)
 
 ![Gate Distribution](outputs/gate_dist_lambda_low.png)
 
@@ -149,7 +149,7 @@ L_sparsity = Σ |G_ij|
 
 ---
 
-## 📈 Additional Performance Metrics
+##  Additional Performance Metrics
 
 ### Learning Curves
 
@@ -196,7 +196,7 @@ Highlights common misclassification patterns:
 
 ---
 
-## 📦 Effective Parameter Count
+##  Effective Parameter Count
 
 | Layer     | Total Weights | Active Weights | Sparsity  |
 | --------- | ------------- | -------------- | --------- |
@@ -206,11 +206,11 @@ Highlights common misclassification patterns:
 | fc4       | 1,280         | ~27            | 97.9%     |
 | **Total** | **1,737,984** | **~36,455**    | **97.9%** |
 
-👉 Achieves **~47.7× compression**
+ Achieves **~47.7× compression**
 
 ---
 
-## 🧠 Analysis and Conclusions
+##  Analysis and Conclusions
 
 ### Key Findings
 
@@ -221,7 +221,7 @@ Highlights common misclassification patterns:
 
 ---
 
-## ⚖️ Trade-off Summary
+##  Trade-off Summary
 
 * **λ = 0.0003** → Best balance (accuracy vs sparsity)
 * **λ = 0.002** → Maximum pruning but lower accuracy
@@ -230,6 +230,6 @@ Highlights common misclassification patterns:
 
 
 
-## 👩‍💻 Author
+##  Author
 
 **Yeshwanthy**
